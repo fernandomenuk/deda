@@ -15,7 +15,7 @@ setup(name='deda',
       license='GNU General Public License v3 or later (GPLv3+)',
       packages=['libdeda', 'deda_bin', 'deda_gui'],
       install_requires=[
-          'numpy', 'opencv-python', 'argparse', 'scipy', 'Pillow', 'PyPDF2', 
+          'numpy', 'opencv-python', 'argparse', 'scipy', 'Pillow', 'pypdf>=3.0.0', 
           'reportlab', 'eel'
       ],
       entry_points={'console_scripts': [
